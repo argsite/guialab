@@ -24,7 +24,7 @@ var data = [
 
     {
         "id": "4",
-        "Exame": "ACIDO FOLICO",
+        "Exame": "ACIDO FOLICO / FOLATO",
         "Codigo": "ACIFO",
         "Tubo": "Vermelho"
     },
