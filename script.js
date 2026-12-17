@@ -884,10 +884,22 @@ var data = [
         "Tubo": "Roxo"
     },
 
-
-
-
     
+    {
+        "id": "6",
+            "Exame": "ALDOSTERONA",
+        "Codigo": "ALDOS",
+        "Tubo": "Amarelo"
+    },
+
+    {
+        "id": "6",
+            "Exame": "RENINA",
+        "Codigo": "RENIN",
+        "Tubo": "Roxo"
+    },
+
+        
     
 ];
 
